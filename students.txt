@@ -1,0 +1,7 @@
+5
+
+24mcmt05    krishna   80 72 69 87 92
+24mcmct07   soumya    98 90 76 90 89
+24mcmt18    kalyan    79 89 65 79 95 
+24mcmt03    subash    65 75 88 67 65
+24mcmct04   sriram    70 34 43 76 79
